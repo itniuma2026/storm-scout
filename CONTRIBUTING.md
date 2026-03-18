@@ -8,6 +8,7 @@ Thank you for your interest in contributing to Storm Scout! This guide covers ev
   - [Test Coverage](#test-coverage)
 - [Code Style](#code-style)
 - [Commit Conventions](#commit-conventions)
+- [Changelog Entries](#changelog-entries)
 - [Pull Request Process](#pull-request-process)
 - [Reporting Issues](#reporting-issues)
 - [Project Context](#project-context)
@@ -159,6 +160,30 @@ feat: add CSV export for impacted offices report (closes #88)
 fix: correct dedup comment labels in advisory.js (closes #121)
 docs: add JSDoc to page-advisories.js (closes #128)
 ```
+
+---
+
+## Changelog Entries
+
+When you open a pull request, add an entry to `CHANGELOG.md` under the `[Unreleased]` section so reviewers and future readers know what changed. Each entry follows this format:
+
+```
+- **category:** description (closes #N)
+```
+
+**Category** is typically one of: `feat`, `fix`, `docs`, `chore`, `test`, or `refactor` — matching the commit type.
+
+### Examples
+
+Here are real entries from the project changelog:
+
+```
+- **feat:** add CSV export for impacted offices report (closes #88)
+- **fix:** correct dedup comment labels in advisory.js (closes #121)
+- **docs:** add JSDoc to page-advisories.js (closes #128)
+```
+
+Keep entries concise (one line), use the imperative mood ("add" not "added"), and always reference the related issue number when one exists.
 
 ---
 
